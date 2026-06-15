@@ -1,0 +1,23 @@
+[project]
+name = "movie-explorer-backend"
+version = "1.0.0"
+description = "Movie Explorer Platform — FastAPI backend"
+requires-python = ">=3.11"
+
+[tool.ruff]
+# Keep line length generous to avoid noisy reformatting churn.
+line-length = 100
+target-version = "py311"
+src = ["app", "tests"]
+
+[tool.ruff.lint]
+# A pragmatic, widely-used rule set:
+#   E/W = pycodestyle, F = pyflakes, I = isort, B = bugbear, UP = pyupgrade, C4 = comprehensions
+select = ["E", "W", "F", "I", "B", "UP", "C4"]
+ignore = [
+    "B008",  # FastAPI uses function calls (Depends/Query) in argument defaults by design.
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

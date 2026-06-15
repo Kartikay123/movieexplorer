@@ -1,0 +1,14 @@
+# Web framework & ASGI server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# ORM & validation
+SQLAlchemy==2.0.36
+pydantic==2.10.4
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1
+
+# Linting
+ruff==0.8.4
